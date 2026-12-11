@@ -1,0 +1,6 @@
+{
+  "name": "منصة الدكتور ياسر ضياء الأسدي | Study Models",
+  "description": "أكاديمية الدكتور ياسر ضياء الأسدي التفاعلية لطب وجراحة الفم والأسنان - قوالب الدراسة التقويمية (Study Models - Orthodontics Lecture 8)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
